@@ -1,0 +1,39 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+
+.title {
+    color: #1e90ff;
+}
+
+
+.doctor-box {
+    width: 300px;
+    margin: auto;
+    padding: 15px;
+}
+
+
+.doctor-box:hover {
+    background-color: #e6f7ff;
+}
+
+
+.doctor-box img {
+    width: 150px;
+}
+
+
+.doctor-name {
+    color: #1e90ff;
+}
+
+.doctor-major {
+    color: #333;
+}
+
+.service {
+    color: #000;
+}

@@ -1,0 +1,26 @@
+h3 {
+    color: #1e90ff;
+    text-align: center;
+}
+
+form {
+    width: 300px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    border: 1px solid #1e90ff;
+    padding: 5px;
+}
+
+textarea {
+    height: 80px;
+}
+
+button {
+    background-color: #00bfff;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+}

@@ -1,0 +1,16 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+.Tiêu đề h1 {
+    color: #000000;
+    margin-top: 20px;
+    background-color: #00973f;
+}
+.Tiêu đề p {
+    font-size: 18px;
+    color: #000000;
+    background-color: #00973f;
+}
